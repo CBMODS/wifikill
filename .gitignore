@@ -1,0 +1,19 @@
+# Builds y firmas: las releases llevan solo la última build
+*.apk
+*.idsig
+*.keystore
+build/
+work/
+dec/build/
+dec/dec.clean/
+dec.orig/build/
+# Binarios nativos sueltos (fuente en native/wfk.c; el asset va en dec/assets/wfk)
+native/wfk
+native/wfk.dbg
+native/wfk.new
+# Logs de pruebas en dispositivo
+live.txt
+log_now.txt
+ps_now.txt
+stream.txt
+state_now.txt

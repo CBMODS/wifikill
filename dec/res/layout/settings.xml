@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:key="first_preferencescreen"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <CheckBoxPreference android:title="Notification Bar" android:key="notification_bar" android:summary="Show notification bar" android:defaultValue="false" />
+    <CheckBoxPreference android:title="MAC TO Vendor resolving" android:key="m2v_load" android:summary="Try finding out the device vendor" android:defaultValue="true" />
+    <CheckBoxPreference android:title="Vibration" android:key="vibrate_on_find" android:summary="Vibrate when new IP is found" android:defaultValue="true" />
+    <ListPreference android:entries="@array/sort_methods" android:title="Sort method" android:key="sort_method" android:summary="Select how the devices should be listed" android:defaultValue="0" android:entryValues="@array/sort_methods_values" />
+    <EditTextPreference android:name="Start IP" android:title="Start IP" android:key="start_ip" android:summary="Set IP from which scanning should start" android:defaultValue="" android:inputType="phone" />
+    <EditTextPreference android:name="Stop IP" android:title="Stop IP" android:key="stop_ip" android:summary="Set last IP address to be scanned" android:defaultValue="" android:inputType="phone" />
+    <PreferenceCategory android:title="Killing rules">
+        <CheckBoxPreference android:title="Use iptables" android:key="use_iptables" android:summary="Try using iptables to drop/reject packets" android:defaultValue="true" />
+        <ListPreference android:entries="@array/iptables_reject" android:title="Reject method" android:key="iptables_reject" android:summary="Select how to kill connections in iptables" android:dependency="use_iptables" android:defaultValue="1" android:entryValues="@array/iptables_reject_values" />
+        <EditTextPreference android:name="Redirect IP" android:title="Redirect to IP" android:key="redirect_to" android:summary="Set the IP all HTTP traffic should be redirected" android:defaultValue="127.0.0.1" android:inputType="phone" />
+    </PreferenceCategory>
+</PreferenceScreen>

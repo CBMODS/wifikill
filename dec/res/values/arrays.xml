@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="iptables_reject">
+        <item>DROP policy</item>
+        <item>DROP policy + REJECT target</item>
+        <item>DROP policy + redirect to [REDIR_IP]:80</item>
+    </string-array>
+    <string-array name="iptables_reject_values">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+    <string-array name="sort_methods">
+        <item>do not sort</item>
+        <item>sort by IP</item>
+        <item>sort by MAC</item>
+    </string-array>
+    <string-array name="sort_methods_values">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+</resources>

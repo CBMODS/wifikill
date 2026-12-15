@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:id="@id/l_toplayout" android:background="@drawable/top_gradient" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <ToggleButton android:textSize="16.0dp" android:textStyle="bold" android:id="@id/b_start" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textOn="ON" android:textOff="OFF" android:text="ToggleButton" android:layout_weight="3.0" />
+        <CheckBox android:id="@id/cb_all" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="All" android:layout_weight="1.0" />
+    </LinearLayout>
+    <View android:id="@id/hl_top" android:background="#666" android:padding="10.0dp" android:paddingBottom="10.0dp" android:layout_width="wrap_content" android:layout_height="1.0dp" android:layout_below="@id/l_toplayout" />
+    <FrameLayout android:id="@id/l_frame" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_above="@id/ll_ad" android:layout_below="@id/hl_top">
+        <ListView android:id="@id/lv_devices" android:background="#333" android:layout_width="match_parent" android:layout_height="match_parent" android:cacheColorHint="#333" android:divider="@drawable/divider" android:dividerHeight="2.0dp" />
+        <View android:id="@id/shadow_top" android:background="@drawable/shadow_top" android:layout_width="wrap_content" android:layout_height="10.0dp" />
+    </FrameLayout>
+    <LinearLayout android:gravity="center" android:id="@id/ll_search" android:background="@drawable/rectangle" android:padding="10.0px" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_above="@id/ll_ad" android:layout_centerHorizontal="true">
+        <ProgressBar android:id="@id/pb_search" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <TextView android:textStyle="bold" android:id="@id/l_search" android:paddingLeft="8.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Searching for devices: " />
+        <TextView android:textStyle="bold" android:id="@id/search_percent" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0" />
+        <TextView android:textStyle="bold" android:id="@id/tvp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="%" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center" android:id="@id/ll_ad" android:background="#333" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_above="@id/hl_bottom" />
+    <View android:id="@id/hl_bottom" android:background="#444" android:layout_width="wrap_content" android:layout_height="1.0dp" android:layout_above="@id/rl_bottom" />
+    <RelativeLayout android:id="@id/rl_bottom" android:background="@drawable/bottom_gradient" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true">
+        <TextView android:textColor="#d2691e" android:id="@id/l_devices_found" android:paddingLeft="4.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Devices found:" />
+        <TextView android:textStyle="bold" android:textColor="#ffd700" android:id="@id/tv_devices_found" android:paddingLeft="8.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0" android:layout_toRightOf="@id/l_devices_found" android:layout_alignTop="@id/l_devices_found" android:layout_alignBottom="@id/l_devices_found" />
+        <TextView android:textColor="#32cd32" android:id="@id/l_on" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="on:" android:layout_toLeftOf="@id/tv_dev_on" />
+        <TextView android:textStyle="bold" android:textColor="#32cd32" android:id="@id/tv_dev_on" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0" android:layout_toLeftOf="@id/l_off" />
+        <TextView android:textColor="#d2691e" android:id="@id/l_off" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="   off:" android:layout_toLeftOf="@id/tv_dev_off" />
+        <TextView android:textStyle="bold" android:textColor="#d2691e" android:id="@id/tv_dev_off" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0" android:layout_alignParentRight="true" />
+    </RelativeLayout>
+</RelativeLayout>

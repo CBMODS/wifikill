@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="16.0dp" android:textStyle="bold" android:id="@id/textView1" android:paddingLeft="16.0dp" android:paddingTop="16.0dp" android:paddingRight="16.0dp" android:paddingBottom="4.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Enter IP address or Name:" android:shadowColor="#000" android:shadowDx="0.0" android:shadowDy="0.0" android:shadowRadius="8.0" />
+    <EditText android:id="@id/searchbox" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    <View android:id="@id/hl" android:background="@drawable/divider" android:layout_width="match_parent" android:layout_height="2.0dp" />
+    <LinearLayout android:id="@id/linearLayout1" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <Button android:textStyle="bold" android:id="@id/b_search" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Search" android:layout_weight="1.0" />
+        <Button android:id="@id/b_cancel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Cancel" />
+    </LinearLayout>
+</LinearLayout>
